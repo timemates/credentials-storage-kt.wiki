@@ -3,10 +3,8 @@
 **1. Add it in your root settings.gradle.kts at the end of repositories:**
 ```kotlin
 dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
-        mavenCentral()
-        maven("https://jitpack.io")
+        // TODO
     }
 }
 ```
@@ -15,7 +13,7 @@ dependencyResolutionManagement {
 ```kotlin
 val commonMain by getting {
     dependencies {
-        implementation("com.github.kotleni:credentials-storage-kt:-SNAPSHOT")
+        implementation("TODO")
     }
 }
 ```
