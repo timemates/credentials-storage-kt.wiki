@@ -1,6 +1,6 @@
 ### Adding dependency
 
-**1. Add it in your root settings.gradle.kts at the end of repositories:**
+**1. Add TimeMates Maven to your build script:**
 ```kotlin
 repositories {
     maven("https://maven.timemates.io")
