@@ -10,7 +10,7 @@ Create a common factory class or method to obtain a CredentialsStorage instance.
 
 ```kotlin
 // common
-except class CredentialsStorageFactory {
+expect class CredentialsStorageFactory {
     fun create(): CredentialsStorage
 }
 ```
