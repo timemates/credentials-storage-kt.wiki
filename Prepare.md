@@ -2,19 +2,15 @@
 
 **1. Add it in your root settings.gradle.kts at the end of repositories:**
 ```kotlin
-dependencyResolutionManagement {
-    repositories {
-        // TODO
-    }
+repositories {
+    maven("https://maven.timemates.io")
 }
 ```
 
 **2. Add the dependency:**
 ```kotlin
-val commonMain by getting {
-    dependencies {
-        implementation("TODO")
-    }
+dependencies {
+    commonMainImplementation("io.timemates.credentials:credentials-manager:1.0.0")
 }
 ```
 
@@ -55,4 +51,4 @@ actual class CredentialsStorageFactory {
 }
 ```
 
-And now, you can go to [Usage examples](https://github.com/kotleni/credentials-manager-lib/wiki/Usage-examples).
+And now, you can go to [Usage examples](https://github.com/timemates/credentials-storage-kt/wiki/Usage-examples).
