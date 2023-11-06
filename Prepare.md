@@ -1,8 +1,23 @@
 ### Adding dependency
-**First add library dependency to your project.**
 
+**1. Add it in your root settings.gradle.kts at the end of repositories:**
 ```kotlin
-// todo
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        mavenCentral()
+        maven("https://jitpack.io")
+    }
+}
+```
+
+**2. Add the dependency:**
+```kotlin
+val commonMain by getting {
+    dependencies {
+        implementation("com.github.kotleni:credentials-storage-kt:-SNAPSHOT")
+    }
+}
 ```
 
 ### Constructing instance
@@ -42,4 +57,4 @@ actual class CredentialsStorageFactory {
 }
 ```
 
-And now, you can go to [Docs](https://github.com/kotleni/credentials-manager-lib/wiki/Usage-examples).
+And now, you can go to [Usage examples](https://github.com/kotleni/credentials-manager-lib/wiki/Usage-examples).
