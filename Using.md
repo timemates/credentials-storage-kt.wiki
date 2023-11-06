@@ -1,1 +1,1 @@
-a
+This page describes instructions for using the library in a multiplatform project.
