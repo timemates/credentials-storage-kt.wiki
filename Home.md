@@ -1,0 +1,1 @@
+Multiplatform Kotlin library for storing key-value credentials.
