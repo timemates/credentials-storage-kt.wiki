@@ -42,4 +42,4 @@ actual class CredentialsStorageFactory {
 }
 ```
 
-And now, you can go to [Docs](https://github.com/kotleni/credentials-manager-lib/wiki/Usage-docs).
+And now, you can go to [Docs](https://github.com/kotleni/credentials-manager-lib/wiki/Usage-examples).
