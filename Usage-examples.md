@@ -12,8 +12,8 @@ credentialsStorage.setBoolean("key", false)
 ```kotlin
 val credentialsStorage: CredentialsStorage
 
-val string = credentialsStorage.getString("key")
-val int = credentialsStorage.getInt("key")
-val long = credentialsStorage.getLong("key")
-val boolean = credentialsStorage.getBoolean("key")
+val string: String? = credentialsStorage.getString("key")
+val int: Int? = credentialsStorage.getInt("key")
+val long: Long? = credentialsStorage.getLong("key")
+val boolean: Boolean? = credentialsStorage.getBoolean("key")
 ```
