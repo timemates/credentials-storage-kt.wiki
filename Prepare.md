@@ -3,14 +3,14 @@
 **1. Add TimeMates Maven to your build script:**
 ```kotlin
 repositories {
-    maven("https://maven.timemates.io")
+    maven("https://maven.timemates.org/releases")
 }
 ```
 
 **2. Add the dependency:**
 ```kotlin
 dependencies {
-    commonMainImplementation("io.timemates.credentials:credentials-manager:1.0.0")
+    commonMainImplementation("org.timemates.credentials:credentials-manager:1.0.0")
 }
 ```
 
